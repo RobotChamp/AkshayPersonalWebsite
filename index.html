@@ -168,6 +168,16 @@ section{padding:96px 0;border-top:1px solid var(--line)}
 .awards li::before{content:"✦";color:var(--marigold)}
 
 /* skills */
+.credentials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+@media (max-width:980px){.credentials-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.credentials-grid{grid-template-columns:1fr}}
+.credential{background:var(--card);border:1.5px solid var(--ink);border-radius:18px;padding:22px;display:flex;flex-direction:column;min-height:210px}
+.credential .credential-kind{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--moss-2)}
+.credential h3{font-size:1.25rem;margin:8px 0 10px}
+.credential p{color:var(--ink-soft);font-size:.94rem}
+.credential a{align-self:flex-start;margin-top:auto;padding-top:16px;font-weight:600;color:var(--moss);text-decoration:none;border-bottom:2px solid var(--marigold)}
+.credential a:hover{color:var(--ink)}
+
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
 @media (max-width:900px){.skills{grid-template-columns:1fr}}
 .skill{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
@@ -203,6 +213,7 @@ footer .bar{height:auto;flex-wrap:wrap}
         <li><a href="#publications">Publications</a></li>
         <li><a href="#leadership">Leadership</a></li>
         <li><a href="#honours">Honours</a></li>
+        <li><a href="#credentials">Credentials</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -417,6 +428,71 @@ footer .bar{height:auto;flex-wrap:wrap}
       <li>Vice President, ECOSOC Committee, NMMUN</li>
       <li>Merit, Trinity Speech and Drama</li>
     </ul>
+  </div>
+</section>
+
+<!-- Credentials -->
+<section id="credentials">
+  <div class="wrap">
+    <span class="label">Verified documents</span>
+    <h2>Certificates &amp; recommendations</h2>
+    <p class="lede">Selected certificates, fellowship records and letters supporting my academic and project work.</p>
+    <div class="credentials-grid">
+      <article class="credential">
+        <span class="credential-kind">Fellowship · 2026</span>
+        <h3>Climate Leaders Fellowship</h3>
+        <p>Certificate of completion for the Feb-May 2026 fellowship cycle with Rustic Pathways Foundation and Stanford’s Center for Deliberative Democracy.</p>
+        <a href="certificates/Akshay Agarwal Spring 2026 Climate Leaders Fellowship Certificate of Completion.pdf" target="_blank" rel="noopener">View certificate →</a>
+      </article>
+      <article class="credential">
+        <span class="credential-kind">Service · 2026</span>
+        <h3>28 Community Service Hours</h3>
+        <p>Community service certificate for the Spring 2026 Climate Leaders Fellowship.</p>
+        <a href="certificates/Akshay Agarwal Spring 2026 Climate Leaders Fellowship Service Hours Certificate.pdf" target="_blank" rel="noopener">View certificate →</a>
+      </article>
+      <article class="credential">
+        <span class="credential-kind">Recommendation · 2026</span>
+        <h3>Dr. Hemant Kumar Sharma</h3>
+        <p>Letter of recommendation from Scientist F, Solid State Physics Laboratory, DRDO.</p>
+        <a href="certificates/DRDO Scientist F Recommendation.pdf" target="_blank" rel="noopener">View letter →</a>
+      </article>
+      <article class="credential">
+        <span class="credential-kind">Recommendation · 2026</span>
+        <h3>Dr. Kirodi Lal Meena</h3>
+        <p>Recommendation from the Minister of Agriculture and Horticulture, Government of Rajasthan.</p>
+        <a href="certificates/Letter of Recommendation- Dr Kirodi Lal Meena( Minister of Agriculture and HoriCulture) (1).pdf" target="_blank" rel="noopener">View letter →</a>
+      </article>
+      <article class="credential">
+        <span class="credential-kind">Recommendation · 2026</span>
+        <h3>Sanjay Sharma</h3>
+        <p>Recommendation from the Minister of Forest, Environment and Climate Change, Government of Rajasthan.</p>
+        <a href="certificates/Letter of Recommendation- Sanjay Sharma( Minister of Forest, Climate Change, Science &amp; Technology) (1).pdf" target="_blank" rel="noopener">View letter →</a>
+      </article>
+      <article class="credential">
+        <span class="credential-kind">Endorsement · 2026</span>
+        <h3>Ashok Gehlot</h3>
+        <p>Letter of recommendation and endorsement from the former Chief Minister of Rajasthan.</p>
+        <a href="certificates/LOR and Letter of Endorsement- Ashok Gehlot Former CM of Rajasthan.jpg" target="_blank" rel="noopener">View letter →</a>
+      </article>
+      <article class="credential">
+        <span class="credential-kind">Award · 2026</span>
+        <h3>World Economics Cup</h3>
+        <p>Gold Team Award and Highest Distinction in the 2026 World Economics Cup.</p>
+        <a href="certificates/EAE.pdf" target="_blank" rel="noopener">View certificate →</a>
+      </article>
+      <article class="credential">
+        <span class="credential-kind">Internship · 2026</span>
+        <h3>Python Development Internship</h3>
+        <p>One-month internship completion certificate from The Developers Arena.</p>
+        <a href="certificates/Akshay_Agarwal_Internship_Certificate.pdf" target="_blank" rel="noopener">View certificate →</a>
+      </article>
+      <article class="credential">
+        <span class="credential-kind">Robotics · 2025</span>
+        <h3>WRO India Regional 3rd Place</h3>
+        <p>Future Innovators Senior certificate for Team Eco Rover at the 2025 Jaipur regional championship.</p>
+        <a href="certificates/Akshay-Agarwal- Regional Round 3rd.pdf" target="_blank" rel="noopener">View certificate →</a>
+      </article>
+    </div>
   </div>
 </section>
 
